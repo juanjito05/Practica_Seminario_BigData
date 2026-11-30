@@ -1,0 +1,17 @@
+[project]
+name = "analista-bigdata"
+version = "0.1.0"
+description = "Análisis reproducible de reseñas de Amazon en 6 idiomas con DuckDB y Claude Code."
+readme = "README.md"
+# Mismo Python para todos; uv lo descarga si falta.
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Debe coincidir con la versión que usa mcp-server-motherduck 1.1.0.
+    "duckdb==1.5.6",
+    "huggingface-hub>=0.34",
+    # Usa los certificados del sistema: necesario con antivirus o proxies que inspeccionan HTTPS.
+    "truststore>=0.10",
+]
+
+[tool.uv]
+package = false

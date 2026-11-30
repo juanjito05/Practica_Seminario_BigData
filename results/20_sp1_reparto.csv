@@ -1,0 +1,7 @@
+language,n,n_min_por_estrella,n_max_por_estrella,n_categorias_entran,n_categorias_fuera,n_resenas_fuera
+de,200000,40000,40000,31,0,0
+en,200000,40000,40000,30,1,75
+es,200000,40000,40000,30,1,0
+fr,200000,40000,40000,30,1,0
+ja,200000,40000,40000,27,4,29
+zh,200000,40000,40000,23,8,946

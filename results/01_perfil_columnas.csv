@@ -1,0 +1,10 @@
+columna,n,n_null,n_vacio,n_distintos
+language,1260000,0,0,6
+product_category,1260000,0,0,31
+product_id,1260000,0,0,1001790
+review_body,1260000,0,0,1250510
+review_id,1260000,0,0,1260000
+review_title,1260000,46,0,805246
+reviewer_id,1260000,0,0,1148953
+split,1260000,0,0,3
+stars,1260000,0,0,5

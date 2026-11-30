@@ -1,0 +1,16 @@
+total,n
+celdas con 1 a 29 reseñas (todas las particiones),6
+celdas idioma x categoría posibles,186
+"celdas que entran (train, 100+ por estrella)",171
+"celdas que no entran, incluidas las vacías",15
+celdas vacías (todas las particiones),4
+reseñas chinas con la plantilla de puntos (todas las particiones),884
+reseñas de test,30000
+reseñas de train,1200000
+reseñas de train en celdas que no entran,1050
+reseñas de validation,30000
+reseñas de validation y test,60000
+reseñas en español con exclamación (todas las particiones),8169
+reseñas en todas las particiones,1260000
+réplica: textos distintos que no están en train,59350
+textos distintos de train (idioma+texto),1191160

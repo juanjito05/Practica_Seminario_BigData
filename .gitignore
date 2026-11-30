@@ -1,0 +1,6 @@
+data/
+.venv/
+__pycache__/
+.mcp.json
+.claude/settings.local.json
+.env

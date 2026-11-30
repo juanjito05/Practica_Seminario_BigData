@@ -1,0 +1,7 @@
+comprobacion,n
+estrellas fuera de 1-5 o nulas,0
+product_id en más de un idioma,0
+product_id en más de una categoría,0
+review_id repetidos,0
+reviewer_id en más de un idioma,0
+textos (idioma+texto) en más de una partición,581
