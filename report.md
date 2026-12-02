@@ -122,7 +122,7 @@ En francés, en la réplica, las mayúsculas aparecen en el 1,85 % de las reseñ
 
 **Sin segunda comprobación:** las columnas `p25` y `p75` de `21_sp2_longitud_estrellas`, y la mayoría de las cifras de perfilado (01 a 16), que solo se revisaron por coherencia.
 
-**Revisión manual:** `verify.py` prepara una muestra fija de 150 reseñas en `data/muestra_manual.csv`. Su resultado está en `results/revision_manual_resumen.csv`: 0 marcadas como correctas, 0 como incorrectas y 150 sin revisar. Hasta que se complete, **no se ha hecho la revisión manual**.
+**Revisión manual: no se hizo.** Las comprobaciones son por recálculo independiente, no por lectura humana. `verify.py` deja preparada una muestra fija de 150 reseñas en `data/muestra_manual.csv` para quien quiera revisarla (instrucciones en `README.md`). `results/revision_manual_resumen.csv` registra 0 correctas, 0 incorrectas y 150 sin revisar.
 
 ## 6. Limitaciones
 
@@ -136,6 +136,8 @@ En francés, en la réplica, las mayúsculas aparecen en el 1,85 % de las reseñ
 - **Categorías:** el reparto por categoría no es igual en cada estrella. La subpregunta 3 lo controla para la longitud, pero no para los signos.
 - **Plantillas:** hay 884 reseñas chinas con la plantilla de puntos (`27_totales`). Pueden quedar otras plantillas sin detectar.
 - **Réplica del mismo origen:** validation y test vienen del mismo dataset. Confirman que el resultado no es casual, no que valga para otros datos.
+- **Sin lectura humana de las reseñas:** el recálculo en Python usa las mismas definiciones que el SQL. Confirma que el cálculo es correcto, no que la definición capte lo que se pretende. Por ejemplo, no se ha comprobado leyendo cuántas mayúsculas son énfasis y cuántas siglas.
+- **Reglas y Skills sin prueba en una sesión de Claude Code:** el MCP se probó con `scripts/check_mcp.py`, pero no se comprobó en una sesión interactiva que Claude cargue y respete `CLAUDE.md` y las Skills.
 - **Subpregunta 4 no a ciegas:** sus recuentos se vieron al perfilar, antes de fijar los criterios. El mínimo de reseñas por celda se fijó tras ver cuántas celdas lo cumplían, pero antes de ver las longitudes por estrella.
 
 ## 7. Errores de la IA: detección y cambios

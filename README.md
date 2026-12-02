@@ -89,7 +89,7 @@ claude
 uv run scripts/save_manual_review.py
 ```
 
-Después actualiza el apartado «Revisión manual» de `report.md` y repite `check_report.py`.
+Si se completa, hay que actualizar el apartado «Revisión manual» y las limitaciones de `report.md`, y repetir `check_report.py`.
 
 ## Estructura
 
